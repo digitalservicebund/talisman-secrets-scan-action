@@ -16,9 +16,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@692973e3d937129bcbf40652eb9f2f61becf3332
+        uses: actions/checkout@v4.1.7
 
       - name: Semantic Release
-        uses: digitalservicebund/semantic-release-action@44c10ccaba96446fee0f174c5b944fa517eb217c # v1.0.0
+        uses: digitalservicebund/semantic-release-action@v1.0.3
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
