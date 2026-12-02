@@ -4,4 +4,7 @@ updates:
     directory: /
     schedule:
       interval: weekly
-    cooldown: 7 days
+    cooldown:
+      default-days: 7
+      exclude:
+        - "digitalservicebund/*"
